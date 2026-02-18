@@ -1,0 +1,7 @@
+{
+  "name": "Dzayer Travel - Discover Algeria",
+  "description": "A comprehensive travel booking platform for exploring the wonders of Algeria, featuring trip discovery, guide profiles, and AI-powered itinerary planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
